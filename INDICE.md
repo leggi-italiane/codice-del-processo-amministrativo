@@ -30,7 +30,7 @@
 - [Art. 22](art-022.md)
 - [Art. 23](art-023.md)
 - [Art. 24](art-024.md)
-- [Art. 25](art-025.md)
+- [Art. 25.](art-025.md)
 - [Art. 26](art-026.md)
 - [Art. 27](art-027.md)
 - [Art. 28](art-028.md)
@@ -166,4 +166,3 @@
 - [Art. 2](art-002~4.md)
 - [Art. 3](art-003~4.md)
 - [Art. 4](art-004~3.md)
-- [(continuazione)](art-004~4.md)
