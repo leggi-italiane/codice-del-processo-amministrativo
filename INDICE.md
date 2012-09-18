@@ -151,7 +151,7 @@
 - [Art. 6](art-006~2.md)
 - [Art. 7](art-007~2.md)
 - [Art. 8](art-008~2.md)
-- [Art. 9](art-009~2.md)
+- [Art. 9.](art-009~2.md)
 - [Art. 10](art-010~2.md)
 - [Art. 11](art-011~2.md)
 - [Art.12](art-012~2.md)
