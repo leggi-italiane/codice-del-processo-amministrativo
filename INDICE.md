@@ -77,6 +77,7 @@
 - [Art. 69](art-069.md)
 - [Art. 70](art-070.md)
 - [Art. 71](art-071.md)
+- [Art. 71-bis](art-071-bis.md)
 - [Art. 72](art-072.md)
 - [Art. 73](art-073.md)
 - [Art. 74](art-074.md)
