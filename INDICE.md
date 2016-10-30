@@ -157,6 +157,8 @@
 - [Art. 11](art-011~2.md)
 - [Art.12](art-012~2.md)
 - [Art. 13](art-013~2.md)
+- [Art. 13-bis](art-013-bis.md)
+- [Art. 13-ter](art-013-ter.md)
 - [Art. 14](art-014~2.md)
 - [Art. 15](art-015~2.md)
 - [Art. 16](art-016~2.md)
