@@ -10,4 +10,8 @@
 
 4. Il Consiglio di presidenza della giustizia amministrativa, anche mediante audizione degli organi e delle associazioni di cui al comma 1, effettua un monitoraggio annuale al fine di verificare l'impatto e lo stato di attuazione del decreto di cui al comma 1 e di formulare eventuali proposte di modifica. Il decreto e' soggetto ad aggiornamento con cadenza almeno biennale, con il medesimo procedimento di cui al comma 1.
 
-5. Il giudice e' tenuto a esaminare tutte le questioni trattate nelle pagine rientranti nei suddetti limiti. L'omesso esame delle questioni contenute nelle pagine successive al limite massimo non e' motivo di impugnazione.
+5. Indipendentemente dall'esito del giudizio, la parte che in qualsiasi atto del processo superi, senza avere ottenuto una preventiva autorizzazione, i limiti dimensionali stabiliti ai sensi del presente articolo puo' essere tenuta al pagamento di una somma complessiva per l'intero grado del giudizio fino al doppio del contributo unificato previsto in relazione all'oggetto del giudizio medesimo e, ove occorra, in aggiunta al contributo gia' versato.
+
+5-bis. Il giudice, con la decisione che definisce il giudizio, determina l'importo di cui al comma 5 tenendo conto dell'entita' del superamento dei limiti dimensionali stabiliti ai sensi del presente articolo nonche' della complessita' ovvero della dimensione degli atti impugnati o della sentenza impugnata.
+
+5-ter. Si applica l'articolo 15.
